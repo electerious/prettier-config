@@ -8,7 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
-- Updated dependencies
+- Updated `@electerious/eslint-config` from 6.0.0-rc.3 to 7.0.0
+- Updated `eslint` from 10.8.1 to 10.17.0
+- Updated `prettier` from 3.9.6 to 3.10.3
+- Updated `prettier-plugin-packagejson` from 3.0.2 to 3.1.0
 - Fail lint checks on warnings and use consistent Node test discovery
 
 ### Fixed
