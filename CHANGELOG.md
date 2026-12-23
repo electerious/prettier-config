@@ -11,6 +11,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Updated dependencies
 - Fail lint checks on warnings and use consistent Node test discovery
 
+### Fixed
+
+- JSDoc formatting and import organization now work together, with multiline JSDoc comments and preserved description capitalization
+
 ### Security
 
 - Fixed vulnerabilities in `cross-spawn`, `semver`, and `source-map-js`
